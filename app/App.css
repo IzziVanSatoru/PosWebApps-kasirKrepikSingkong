@@ -1,0 +1,9 @@
+@import "tailwindcss";
+:root {
+  /* 🎨 Color Palette — hanya dua warna */
+  --color-primary: #ff914d;
+  --color-secondary: #ff3131;
+
+  /* 🌈 Gradient hanya untuk palette */
+  --gradient-main: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+}

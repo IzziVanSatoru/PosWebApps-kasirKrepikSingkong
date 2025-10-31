@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
-};
+  // Disable Turbopack
+  experimental: {
+    turbo: false,
+  },
+}
 
-export default nextConfig;
+export default nextConfig
